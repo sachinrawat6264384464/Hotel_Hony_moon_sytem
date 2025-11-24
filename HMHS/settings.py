@@ -73,7 +73,7 @@ TEMPLATES = [
 ]
 
 WSGI_APPLICATION = 'HMHS.wsgi.application'
-CORS_ALLOW_ALL_ORIGINS=True
+
 
 # Database
 # https://docs.djangoproject.com/en/4.2/ref/settings/#databases
@@ -109,7 +109,9 @@ AUTH_PASSWORD_VALIDATORS = [
     },
 ]
 
-
+CORS_ALLOWED_ORIGINS = [
+    "http://localhost:5173",
+]
 # Internationalization
 # https://docs.djangoproject.com/en/4.2/topics/i18n/
 

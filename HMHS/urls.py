@@ -16,7 +16,10 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-
+from HMH.views import*
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('rooms/', get_rooms,name='rooms'),
+    path('guest/', get_guest,name='guest'),
+    path('reservation/', get_reservations,name='reservation'),
 ]
